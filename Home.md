@@ -1,7 +1,7 @@
 Welcome to the Python_BlackJack wiki!
 
 Commands : 
-hit
+hit ;
 split
 status
 double
